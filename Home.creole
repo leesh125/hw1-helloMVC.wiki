@@ -1,6 +1,5 @@
-Welcome to the hw1-helloMVC wiki!
 
-첫번째로 registerForm jsp file 을 작성하였다.
+ 첫번째로 registerForm jsp file 을 작성하였다.
 제목과 테두리를 loginForm의 양식에 맞게 작성하였다.
 추가로 '성별'을 고르는 구간에는 <input type="radio" 를 사용하여 버튼을 삽입하였다.
 그리고 <form action="/hw1-helloMVC/doRegister" method="post"> 을 통해 doRegister에 post 메소드로 이동한다.
